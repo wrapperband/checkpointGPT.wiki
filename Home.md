@@ -1,5 +1,3 @@
-Welcome to the checkpointGPT wiki!
-
 Welcome to the checkpointGPT Wiki!
 
 checkpointGPT is a tool for creating checkpoints of TensorFlow machine learning models based on text inputs. It allows you to generate a machine learning model based on input text, and then save the model as a TensorFlow checkpoint file.
